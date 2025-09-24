@@ -1,0 +1,88 @@
+body {
+  text-align: center;
+  background-color: #283149;
+}
+
+h1 {
+  font-size: 5rem;
+  color: #DBEDF3;
+  font-family: "Arvo", cursive;
+  text-shadow: 3px 0 #DA0463;
+
+}
+
+footer {
+  color: #DBEDF3;
+  font-family: sans-serif;
+}
+
+.w {
+  background-image: url("https://thumb.ac-illust.com/fc/fc343a5651648037b2eda1b6709e8bf6_t.jpeg");
+}
+
+.a {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOW1xmzthbEAB6ymWqUGZY11TjoWv9mCKcmMB3D-tji9X9R5clpHtj_5moNU4RwIxJ_hA&usqp=CAU");
+}
+
+.s {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv_KxqrlylhKXpnKqWLvvd-vY5GkyzWqadGDW04F7nIhKdtj3sBARXBVWjHYW9evjpHcA&usqp=CAU");
+}
+
+.d {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPbRHWpcxb612ADqgHL71_Yl1KLgt7sd87PqGBPeJUJ3M7ojDjbdgT5CrAab37IueR2HQ&usqp=CAU");
+}
+
+.j {
+  background-image: url("https://thumb.ac-illust.com/ee/eef9be21b91da15617b3d057d903dc99_t.jpeg ");
+}
+
+.k {
+  background-image: url("https://www.shutterstock.com/image-vector/cymbal-drum-illustration-hand-drawn-260nw-2575106745.jpg");
+}
+
+.l {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS24R2qCVDau7Tvt-3TQhgle8erv5vG-n3dAlRXpkt9y7izdjyHjLcUmmdGqaMGisArNeo&usqp=CAU");
+}
+
+.set {
+  margin: 10% auto;
+}
+
+.game-over {
+  background-color: red;
+  opacity: 0.8;
+}
+
+.pressed {
+  box-shadow: 0 3px 4px 0 #DBEDF3;
+  opacity: 0.5;
+}
+
+.red {
+  color: red;
+}
+
+.drum {
+  outline: none;
+  border: 10px solid #404B69;
+  font-size: 5rem;
+  font-family: 'Arvo', cursive;
+  line-height: 2;
+  font-weight: 900;
+  color: #DA0463;
+  text-shadow: 3px 0 #DBEDF3;
+  border-radius: 15px;
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  text-align: center;
+  margin: 10px;
+  background-color: white;
+}
+
+.pressed {
+  box-shadow: 0 3px 5px #666;
+  transform: scale(0.98);
+  background-color: #ffc107;
+  border-color: #ff9800;
+}
